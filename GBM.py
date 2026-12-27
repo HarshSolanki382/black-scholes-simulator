@@ -1,5 +1,4 @@
 import numpy as np
-import matplotlib.pyplot as plt
 def generate_stock_prices(S0, mu, sigma, T, N, paths=1):
     dt=T/N
     all_prices=[]
